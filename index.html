@@ -1,129 +1,36 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Apple Store Online</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com"> <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <link href="https://fonts.googleapis.com/css2?family=M+PLUS+1:wght@100..900&display=swap" rel="stylesheet">
-</head>
-<body>
-    <header>
-        <a href="" class="logo">
-            <img src="images/AppleStoreOnlineLogo.png" alt="">
-        </a>
-        <nav class="center desktop">
-            <a href="#Iphone">Iphone 17 Pro</a>
-            <a href="#Macbook">Macbook Pro</a>
-            <a href="#AppleVision">Apple Vision</a>
-            <a href="#AppleWatch">Apple Watch</a>
-            <a href="#Accesorios">Accesorios</a>
-        </nav> 
 
-        <nav class="right">
-            <a href="" class="desktop">Tienda</a>
-            <a href="cuenta.html" class="desktop">Cuenta</a>
-            <a href="" id="menuBtn">Menu</a>
-        </nav>
-    </header>
-    <div class="backdrop"></div>
-   
-    <aside class="aside">
-        <button class="close">&times;</button>
-        <a href=""> Apple</a>
-        <a href="">Tienda</a>
-        <a href="">Mac</a>
-        <a href="">iPad</a>
-        <a href="">iPhone</a>
-        <a href="">Watch</a>
-        <a href="">AirPods</a>
-        <a href="">TV y Casa</a>
-        <a href="">Entretenimiento</a>
-        <a href="">Accesorios</a>
-        <a href="">Soporte</a>
-        <a href="">Buscar</a>
-        <a href="">Bolsa</a>
-    </aside>
+    <!-- Favicon de Vite (opcional si lo tienes) -->
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
 
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=M+PLUS+1:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
 
-    <section class="active" id="Iphone">
-  <div class="content">
-    <img src="images/Iphone17pro.png" alt="Iphone 17 Pro" class="product-img">
-    <h1>Iphone 17 Pro</h1>
-    <p>Desde $999.99</p>
-    <div class="buttons">
-      <a href="" class="btn">Comprar</a>
-      <a href="detalleproducto.html?id=iphone" class="btn">Más información</a>
-    </div>
-  </div>
-</section>
+    <!-- Bootstrap CSS (opcional si no lo importas desde JS) -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
 
-<section id="Macbook">
-  <div class="content">
-    <img src="images/MacbookPro.png" alt="Macbook Pro" class="product-img">
-    <h1>Macbook Pro</h1>
-    <p>Desde $1999.99</p>
-    <div class="buttons">
-      <a href="" class="btn">Comprar</a>
-      <a href="detalleproducto.html?id=macbook" class="btn">Más información</a>
-    </div>
-  </div>
-</section>
+    <!-- Bootstrap JS bundle (opcional si tu app lo requiere) -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    ></script>
 
-<section id="AppleVision">
-  <div class="content" >
-    <img src="images/AppleVision.png" alt="Apple Vision" class="product-img">
-    <h1>Apple Vision</h1>
-    <p>Desde $3499.99</p>
-    <div class="buttons">
-      <a href="" class="btn">Comprar</a>
-      <a href="detalleproducto.html?id=vision" class="btn">Más información</a>
-    </div>
-  </div>
-</section>
-
-<section id="AppleWatch">
-  <div class="content">
-    <img src="images/AppleWatch.png" alt="Apple Watch Series 9" class="product-img">
-    <h1>Apple Watch Series 9</h1>
-    <p>Desde $399.99</p>
-    <div class="buttons">
-      <a href="" class="btn">Comprar</a>
-      <a href="detalleproducto.html?id=applewatch" class="btn">Más información</a>
-    </div>
-  </div>
-</section>
-
-<section id="Accesorios">
-  <div class="content">
-    <img src="images/AppleAccesories.png" alt="Accesorios Apple" class="product-img">
-    <h1>Accesorios</h1>
-    <p>Desde $19.99</p>
-    <div class="buttons">
-      <a href="" class="btn">Comprar</a>
-      <a href="detalleproducto.html?id=accesorios" class="btn">Más información</a>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="footer-content">
-    <p>© 2025 Apple Store Online — Todos los derechos reservados</p>
-    <nav class="footer-nav">
-      <a href="#Iphone">Iphone</a>
-      <a href="#Macbook">Macbook</a>
-      <a href="#AppleVision">Vision</a>
-      <a href="#AppleWatch">Watch</a>
-      <a href="#Accesorios">Accesorios</a>
-    </nav>
-  </div>
-</footer>
-
-
-
-    <script src="nav.js"></script>
-
-    <script src="scroll.js"></script>
-    
-</body>
+    <!-- Punto de entrada de Vite/React -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
